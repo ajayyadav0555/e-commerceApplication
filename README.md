@@ -1,50 +1,118 @@
-# Welcome to your Expo app 👋
+# 🛍️ E-Commerce Product Listing App (React Native - Expo)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📱 Overview
 
-## Get started
+This is a simple 2-screen mobile application built using **React Native (Expo)**.
+It simulates a basic fashion e-commerce experience with product browsing and cart interaction.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 🚀 Features
 
-2. Start the app
+### 🏠 Product Listing Screen
 
-   ```bash
-   npx expo start
-   ```
+* Fetches products from FakeStore API
+* Displays products in a **2-column grid layout**
+* Each product shows:
 
-In the output, you'll find options to open the app in a
+  * Image
+  * Title
+  * Price
+* Pull-to-refresh functionality
+* Add to Cart & Wishlist actions
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 🔍 Product Detail Screen
 
-## Get a fresh project
+* Displays:
 
-When you're ready, run:
+  * Large product image
+  * Product title
+  * Price
+  * Description
+  * Rating (if available)
+* Clean and structured UI
+* Back navigation with minimal header
+
+---
+
+### 🛒 Cart Functionality
+
+* Global cart state using **React Context**
+* Cart icon in header with **dynamic badge count**
+* Add to cart updates badge instantly
+* Toast feedback on adding items
+
+---
+
+### 🎨 UI & UX
+
+* Custom reusable components (Header, ProductCard)
+* Responsive grid layout
+* Clean spacing and modern design
+* Safe area handling for all devices
+
+---
+
+## 🧠 Technical Highlights
+
+* Built using **Expo Router (file-based navigation)**
+* API integration using **Axios**
+* State management using **React Context**
+* Modular and reusable component structure
+* User feedback using **react-native-toast-message**
+
+---
+
+## 📦 Tech Stack
+
+* React Native (Expo)
+* Expo Router
+* Axios
+* React Context API
+* react-native-toast-message
+* react-native-safe-area-context
+
+---
+
+## ▶️ Getting Started
+
+### 1. Clone the repository
 
 ```bash
-npm run reset-project
+git clone <your-repo-link>
+cd ecommerce-app
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Install dependencies
 
-## Learn more
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+### 3. Run the app
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 📸 Demo
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+(Optional: Add screenshots or screen recording here)
+
+---
+
+## 💡 Notes
+
+* This project focuses on UI, navigation, and basic state management.
+* Designed to demonstrate clean architecture and mobile UX best practices.
+
+---
+
+## 👨‍💻 Author
+
+Your Name
+Ajay yadav
